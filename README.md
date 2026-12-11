@@ -1,39 +1,57 @@
-# Students Management and Sales Data Analysis
+# Student Management and Sales Data Analysis
 
 ## Project Description
-This project is a Python program that manages student information and performs basic sales data analysis.
 
-## Part 1: Students Management
-This section allows users to:
+This project is a menu-driven Python program that combines student management with sales data analysis.
 
-1. Add student information, including name, height, and weight.
-2. Save student information in a CSV file.
-3. Calculate the average height of students.
-4. Find the student with the maximum weight.
-5. Display statistical information about students.
-6. Calculate the BMI of students.
+It uses Python functions, lists, dictionaries, CSV files, NumPy, and Pandas to perform different operations.
+
+## Part 1: Student Management
+
+This section manages student information and provides the following features:
+
+1. **Add Student:** Enter a student's name, height, and weight.
+2. **Save to File:** Save student information in a CSV file.
+3. **Average Height:** Calculate the average height of all students.
+4. **Maximum Weight:** Find the student with the highest weight.
+5. **Statistics:** Display the maximum, minimum, and average height and weight.
+6. **BMI Calculation:** Calculate and display the BMI of each student.
 
 ## Part 2: Sales Data Analysis
-This section uses NumPy and Pandas to create and analyze sales data.
 
-The program includes the following features:
+This section creates a sample sales dataset using NumPy and analyzes it using Pandas.
 
-7. Calculate total revenue.
-8. Calculate average sales of each product.
-9. Calculate sales of each city.
-10. Find minimum sales of each product in each city.
+The dataset includes:
+- Order ID
+- Product
+- Category
+- Quantity
+- Unit Price
+- City
+- Date
+
+The program provides the following sales analysis features:
+
+7. **Total Revenue:** Calculate the total revenue from all sales.
+8. **Average Sales of Each Product:** Calculate the average revenue for each product.
+9. **Sales of Each City:** Calculate the total revenue for each city.
+10. **Minimum Sales of Each Product in Each City:** Find the minimum revenue for each product in each city.
 
 ## Libraries Used
-- Python
-- CSV
-- NumPy
-- Pandas
+
+- **CSV:** To save student information in CSV files.
+- **NumPy:** To generate sample sales data.
+- **Pandas:** To create, organize, and analyze the sales dataset.
 
 ## How to Run
+
 1. Open the `final_project.ipynb` file in Jupyter Notebook.
-2. Run the notebook cells in order.
-3. Follow the menu instructions.
-4. Enter the desired option to use the program.
+2. Run the notebook cell.
+3. The program displays a menu with different options.
+4. Enter the number of your desired operation.
+5. Follow the instructions displayed by the program.
+6. Enter `0` to exit the program.
 
 ## Author
+
 Student Python Project
